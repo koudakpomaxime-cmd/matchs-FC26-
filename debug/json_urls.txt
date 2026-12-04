@@ -1,0 +1,12 @@
+https://1xbet.com/bff-api/config/group/get?groups=b.core,d.core&lang=fr&d=1xbet.com&g=US&p=455
+https://1xbet.com/analytics-module-api/v1/analytics?projectId=455&domain=1xbet.com&country=us
+https://1xbet.com/bff-api/config/group/get?groups=d.customize&lang=fr&d=1xbet.com&g=US&p=455
+https://1xbet.com/bff-api/config/group/get?groups=d.technical,d.global&lang=fr&d=1xbet.com&g=US&p=455
+https://1xbet.com/genfiles/web-app-v2/dictionary2/v3_block_pages/fr/dictionary_8b357a35228389a29bc88991eafb94d6.json
+https://1xbet.com/genfiles/web-app-v2/dictionary2/v3_main/fr/dictionary_8675bd1218837e3a2802158db64f9483.json
+https://1xbet.com/fatman-api/a6f69e4388362d761ee5bb073edb23ae3d9341fb/ab.json
+https://1xbet.com/sys-popup-app-front/fr/block
+https://1xbet.com/fatman-api/a6f69e4388362d761ee5bb073edb23ae3d9341fb/event.json
+https://1xbet.com/bff-api/config/v2/contacts.json?lang=fr&country=153&isVipUser=false&d=1xbet.com&g=US&p=455
+https://1xbet.com/fatman-api/a6f69e4388362d761ee5bb073edb23ae3d9341fb/event.json
+https://1xbet.com/bff-api/config/group/get?groups=d.popup&lang=fr&d=1xbet.com&g=US&p=455
